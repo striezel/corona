@@ -22,12 +22,12 @@ Dependency updates:
 * update pkg-config to 0.3.34
 * update proc-macro2 to 1.0.107
 * update quote to 1.0.47
-* update regex to 1.13.1
-* update regex-automata to 0.4.18
-* update regex-syntax to 0.8.11
+* update regex to 1.13.2
+* update regex-automata to 0.4.19
+* update regex-syntax to 0.8.12
 * update ryu to 1.0.23
 * update serde_core to 1.0.229
-* update smallvec to 1.16.5
+* update smallvec to 1.16.6
 * update syn v2 to 2.0.119
 * update syn v3 to 3.0.10
 * update typenum to 1.20.1
