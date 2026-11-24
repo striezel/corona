@@ -10,6 +10,7 @@ The plotly.js library is updated from version 3.2.0 to version 4.3.0.
 
 Dependency updates:
 
+* update ahash to 0.8.13
 * update aho-corasick to 1.1.5
 * update autocfg to 1.5.1
 * update bitflags to 2.13.2
@@ -32,7 +33,7 @@ Dependency updates:
 * update syn v3 to 3.0.10
 * update typenum to 1.20.1
 * update unicode-ident to 1.0.27
-* update zerocopy to 0.8.64
+* update zerocopy to 0.8.65
 
 ## Version 0.20.1 (2025-12-01)
 
