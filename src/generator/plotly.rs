@@ -25,19 +25,19 @@ pub struct Plotly
 impl Plotly
 {
   /// basic file name of the plotly-basic.min.js file
-  pub const FILE_NAME: &'static str = "plotly-basic-4.3.0.min.js";
+  pub const FILE_NAME: &'static str = "plotly-basic-4.3.1.min.js";
 
   /// relative path to plotly-basic.min.js
-  pub const ASSET_PATH: &'static str = "./assets/plotly-basic-4.3.0.min.js";
+  pub const ASSET_PATH: &'static str = "./assets/plotly-basic-4.3.1.min.js";
 
   #[cfg(not(target_family = "windows"))]
-  const PLOTLY_JS: &'static [u8] = include_bytes!("../assets/plotly-basic-4.3.0.min.js");
+  const PLOTLY_JS: &'static [u8] = include_bytes!("../assets/plotly-basic-4.3.1.min.js");
 
   #[cfg(target_family = "windows")]
-  const PLOTLY_JS: &'static [u8] = include_bytes!("..\\assets\\plotly-basic-4.3.0.min.js");
+  const PLOTLY_JS: &'static [u8] = include_bytes!("..\\assets\\plotly-basic-4.3.1.min.js");
 
   /// SHA256 digest of plotly-basic.min.js
-  const SHA256: &'static str = "83af6e1515a1652425cb2b7e3392cc42b6008565f5aa037c9203c747a2476dc7";
+  const SHA256: &'static str = "ca71d82704e1e7fbc7cd0b8813845b048bbb0f56e4dae66188d2be2dc3f1f9aa";
 
   /**
    * Checks whether the data has the expected hash.
