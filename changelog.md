@@ -18,7 +18,7 @@ Dependency updates:
 * update chrono to 0.4.45
 * update itoa to 1.0.19
 * update libc to 0.2.191
-* update memchr to 2.8.3
+* update memchr to 2.8.4
 * update once_cell to 1.21.4
 * update pkg-config to 0.3.34
 * update proc-macro2 to 1.0.107
