@@ -16,6 +16,7 @@ Dependency updates:
 * update bitflags to 2.13.2
 * update cfg-if to 1.0.5
 * update chrono to 0.4.45
+* update getrandom to 0.4.4
 * update itoa to 1.0.19
 * update libc to 0.2.191
 * update memchr to 2.8.4
@@ -23,6 +24,7 @@ Dependency updates:
 * update pkg-config to 0.3.34
 * update proc-macro2 to 1.0.107
 * update quote to 1.0.47
+* update r-efi to 7.2.0
 * update regex to 1.13.2
 * update regex-automata to 0.4.19
 * update regex-syntax to 0.8.12
