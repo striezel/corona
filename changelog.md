@@ -29,7 +29,7 @@ Dependency updates:
 * update regex-automata to 0.4.19
 * update regex-syntax to 0.8.12
 * update ryu to 1.0.23
-* update serde_core to 1.0.229
+* update serde_core to 1.0.230
 * update smallvec to 1.16.6
 * update syn v2 to 2.0.119
 * update syn v3 to 3.0.10
