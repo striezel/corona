@@ -15,7 +15,7 @@ Dependency updates:
 * update autocfg to 1.5.1
 * update bitflags to 2.13.2
 * update cfg-if to 1.0.5
-* update chrono to 0.4.45
+* update chrono to 0.4.46
 * update getrandom to 0.4.4
 * update itoa to 1.0.19
 * update libc to 0.2.191
